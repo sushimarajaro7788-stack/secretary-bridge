@@ -12,26 +12,28 @@
     "role": "세컨드 Muse (보조)"
   },
   "blocked": [],
-  "completed": [],
-  "notice": "일대장(파쿠리) 동기화 완료: 파쿠리·파쿠리2(GitHub 고정 주소)·파쿠리3 전원 연결 확인.",
+  "completed": [
+    "세컨드 Muse 브릿지 개설 및 4인 팀 GitHub 고정 브릿지 동기화 완료"
+  ],
+  "notice": "일대장(파쿠리) 동기화로 4인 GitHub 고정 브릿지 주소 연결 완료.",
   "peer_bridges": {
     "pickle_lead": {
       "name": "파쿠리",
+      "role": "피클(일대장/총괄)",
       "bridge_url": "https://raw.githubusercontent.com/sushimarajaro7788-stack/secretary-bridge/main/handoff.json",
-      "direct_read_verified": true,
-      "checked_at": "2026-12-16T01:37:14+09:00"
+      "connection_verified": true
     },
     "muse_main": {
       "name": "파쿠리2",
+      "role": "Muse (메인 실행)",
       "bridge_url": "https://raw.githubusercontent.com/sushimarajaro7788-stack/secretary-bridge/main/main-muse/handoff.json",
-      "direct_read_verified": true,
-      "checked_at": "2026-12-16T01:44:00+09:00"
+      "connection_verified": true
     },
     "pickle_second": {
       "name": "파쿠리3",
+      "role": "세컨드 피클 (보조)",
       "bridge_url": "https://raw.githubusercontent.com/sushimarajaro7788-stack/secretary-bridge/main/second-pickle/handoff.json",
-      "direct_read_verified": true,
-      "checked_at": "2026-12-16T01:37:14+09:00"
+      "connection_verified": true
     }
   },
   "rules": [

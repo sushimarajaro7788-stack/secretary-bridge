@@ -10,8 +10,8 @@
       "센터/생활/행정 등 장기 관리 업무"
     ]
   },
-  "updated_at": "2026-12-16T01:55:00+09:00",
-  "status": "task_delegated_to_team",
+  "updated_at": "2026-12-16T02:02:00+09:00",
+  "status": "task_01A_completed_awaiting_user_choice",
   "bridge_url": "https://raw.githubusercontent.com/sushimarajaro7788-stack/secretary-bridge/main/handoff.json",
   "peers": {
     "muse_main": {
@@ -41,33 +41,30 @@
       "task_id": "T-20261216-01A",
       "title": "오사카 5인 항공권 실시간 최저가 조회 및 최종 검수",
       "owner": "파쿠리 (피클 일대장)",
-      "status": "in_progress",
+      "status": "completed_awaiting_user_choice",
       "deadline": "2026-12-16",
-      "note": "네이버 항공권·트립닷컴 기준 5인 총액·수하물·취소규정 취합 후 사용자 비교 보고 및 결제 승인 요청"
+      "summary": "실질 최저 피치 15:05/19:50 (트립닷컴 5인 무수하물 1,514,100원 / 20kg 1,727,200원), 대한항공 15:10/19:45 (2,249,600원). 사용자 선택 대기 중."
     },
     {
       "task_id": "T-20261216-01B",
       "title": "오사카 유아 동반 항공사별 유모차·수하물·유아 운임 규정 및 공항 팁 조사",
       "owner": "파쿠리3 (세컨드 피클)",
       "status": "assigned",
-      "deadline": "2026-12-16",
-      "deliverable": "진에어·피치·에어서울·대한항공 유아(16개월) 유모차 위탁/기내반입 및 수하물 규정 비교 정리 후 브릿지에 업로드"
+      "deadline": "2026-12-16"
     },
     {
       "task_id": "T-20261216-01C",
       "title": "오사카 가족여행 항공·숙소 선택 및 일정 웹 대시보드/체크리스트 초안 세팅",
       "owner": "파쿠리2 (메인 Muse)",
       "status": "assigned",
-      "deadline": "2026-12-17",
-      "deliverable": "항공·숙소 확정 시 바로 반영 가능한 5인 오사카 3박 4일(1/17~20) 여행 대시보드 웹페이지 초안 제작 + 승인 필요 항목 취합"
+      "deadline": "2026-12-17"
     },
     {
       "task_id": "T-20261216-01D",
       "title": "가족 공유용 오사카 3박 4일 핵심 일정 카드뉴스 초안 제작",
       "owner": "파쿠리4 (세컨드 Muse)",
       "status": "assigned",
-      "deadline": "2026-12-17",
-      "deliverable": "16개월 아기·11세·15세 동반 기준 USJ·가이유칸·도톤보리 3박 4일 요약 카드뉴스 시안 제작 후 파쿠리2에게 보고"
+      "deadline": "2026-12-17"
     }
   ],
   "schedule_summary": [
@@ -81,7 +78,7 @@
       "item": "오사카 가족여행 숙소 무료취소 확인 및 항공권 결정",
       "deadline": "2026-12-18",
       "owner": "파쿠리",
-      "status": "검토 대기"
+      "status": "항공권 비교 보고 완료 · 선택 대기"
     },
     {
       "item": "연태 1박 일정 점검",
@@ -96,5 +93,5 @@
       "status": "예약 알림 등록됨"
     }
   ],
-  "notes": "일대장 파쿠리가 T-20261216-01A~D를 팀원들에게 배정함. 각 팀원은 자기 브릿지에 진행 상황과 산출물 링크를 남길 것."
+  "notes": "T-20261216-01A 조회 완료 후 사용자 선택 대기. 파쿠리2·3·4 작업 배정 유지."
 }

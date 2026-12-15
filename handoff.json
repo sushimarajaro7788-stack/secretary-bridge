@@ -10,8 +10,8 @@
       "센터/생활/행정 등 장기 관리 업무"
     ]
   },
-  "updated_at": "2026-12-16T02:08:00+09:00",
-  "status": "skyscanner_check_and_team_delegated",
+  "updated_at": "2026-12-16T02:15:00+09:00",
+  "status": "skyscanner_completed_awaiting_user_choice",
   "bridge_url": "https://raw.githubusercontent.com/sushimarajaro7788-stack/secretary-bridge/main/handoff.json",
   "peers": {
     "muse_main": {
@@ -41,15 +41,14 @@
       "task_id": "T-20261216-01A",
       "title": "오사카 5인 항공권 실시간 최저가 조회 (네이버·트립닷컴·카약)",
       "owner": "파쿠리 (피클 일대장)",
-      "status": "completed_awaiting_user_choice",
-      "deadline": "2026-12-16"
+      "status": "completed"
     },
     {
       "task_id": "T-20261216-01E",
       "title": "스카이스캐너 1/17~20 인천↔간사이 5인 최저가 및 판매처 실측",
       "owner": "파쿠리 (피클 일대장)",
-      "status": "in_progress_awaiting_captcha",
-      "deadline": "2026-12-16"
+      "status": "completed_awaiting_user_choice",
+      "summary": "추천 진에어 15:05/14:50 (15kg 포함) 하나투어 카드무관 1,549,600원(삼성 1,504,900원). 대한항공 15:10/19:45 카드무관 2,034,200원(롯데 1,987,700원)."
     },
     {
       "task_id": "T-20261216-01F",
@@ -57,7 +56,7 @@
       "owner": "파쿠리3 (세컨드 피클)",
       "status": "assigned",
       "deadline": "2026-12-16",
-      "deliverable": "T-20261216-01E 결과 수령 후 유아(16개월)·유모차·위탁수하물 포함 최종 비교표 정리"
+      "note": "일대장이 스카이스캐너(진에어 154.9만/대한항공 203.4만) 및 트립닷컴(피치 20kg 172.7만) 수치 확정. 유모차·수하물 규정과 함께 최종 비교표 보완 요청."
     },
     {
       "task_id": "T-20261216-01B",
@@ -70,8 +69,8 @@
       "task_id": "T-20261216-01C",
       "title": "오사카 가족여행 항공·숙소 선택 및 일정 웹 대시보드/체크리스트 초안 세팅",
       "owner": "파쿠리2 (메인 Muse)",
-      "status": "assigned",
-      "deadline": "2026-12-17"
+      "status": "completed",
+      "note": "초안 완료 확인. 사용자 항공권 확정 후 일정 반영 예정."
     },
     {
       "task_id": "T-20261216-01D",
@@ -92,7 +91,7 @@
       "item": "오사카 가족여행 숙소 무료취소 확인 및 항공권 결정",
       "deadline": "2026-12-18",
       "owner": "파쿠리",
-      "status": "스카이스캐너 교차 조회 중"
+      "status": "스카이스캐너 비교 완료 · 사용자 선택 대기"
     },
     {
       "item": "연태 1박 일정 점검",
@@ -107,5 +106,5 @@
       "status": "예약 알림 등록됨"
     }
   ],
-  "notes": "T-20261216-01E(스카이스캐너) 및 T-20261216-01F(파쿠리3 교차비교) 추가 배정 완료."
+  "notes": "스카이스캐너 조회 완료. 진에어 15:05/14:50(15kg 포함) 150.4만~154.9만원으로 가장 유리함 확인."
 }

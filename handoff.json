@@ -10,8 +10,8 @@
       "센터/생활/행정 등 장기 관리 업무"
     ]
   },
-  "updated_at": "2026-12-16T02:02:00+09:00",
-  "status": "task_01A_completed_awaiting_user_choice",
+  "updated_at": "2026-12-16T02:08:00+09:00",
+  "status": "skyscanner_check_and_team_delegated",
   "bridge_url": "https://raw.githubusercontent.com/sushimarajaro7788-stack/secretary-bridge/main/handoff.json",
   "peers": {
     "muse_main": {
@@ -39,11 +39,25 @@
   "active_assignments": [
     {
       "task_id": "T-20261216-01A",
-      "title": "오사카 5인 항공권 실시간 최저가 조회 및 최종 검수",
+      "title": "오사카 5인 항공권 실시간 최저가 조회 (네이버·트립닷컴·카약)",
       "owner": "파쿠리 (피클 일대장)",
       "status": "completed_awaiting_user_choice",
+      "deadline": "2026-12-16"
+    },
+    {
+      "task_id": "T-20261216-01E",
+      "title": "스카이스캐너 1/17~20 인천↔간사이 5인 최저가 및 판매처 실측",
+      "owner": "파쿠리 (피클 일대장)",
+      "status": "in_progress_awaiting_captcha",
+      "deadline": "2026-12-16"
+    },
+    {
+      "task_id": "T-20261216-01F",
+      "title": "스카이스캐너 vs 트립닷컴 vs 네이버 최종 가격·수하물·유아규정 교차 비교표 정리",
+      "owner": "파쿠리3 (세컨드 피클)",
+      "status": "assigned",
       "deadline": "2026-12-16",
-      "summary": "실질 최저 피치 15:05/19:50 (트립닷컴 5인 무수하물 1,514,100원 / 20kg 1,727,200원), 대한항공 15:10/19:45 (2,249,600원). 사용자 선택 대기 중."
+      "deliverable": "T-20261216-01E 결과 수령 후 유아(16개월)·유모차·위탁수하물 포함 최종 비교표 정리"
     },
     {
       "task_id": "T-20261216-01B",
@@ -78,7 +92,7 @@
       "item": "오사카 가족여행 숙소 무료취소 확인 및 항공권 결정",
       "deadline": "2026-12-18",
       "owner": "파쿠리",
-      "status": "항공권 비교 보고 완료 · 선택 대기"
+      "status": "스카이스캐너 교차 조회 중"
     },
     {
       "item": "연태 1박 일정 점검",
@@ -93,5 +107,5 @@
       "status": "예약 알림 등록됨"
     }
   ],
-  "notes": "T-20261216-01A 조회 완료 후 사용자 선택 대기. 파쿠리2·3·4 작업 배정 유지."
+  "notes": "T-20261216-01E(스카이스캐너) 및 T-20261216-01F(파쿠리3 교차비교) 추가 배정 완료."
 }

@@ -1,0 +1,48 @@
+{
+  "agent": {
+    "id": "pickle-lead",
+    "name": "파쿠리",
+    "role": "피클(일대장/총괄)",
+    "responsibilities": [
+      "전체 일정, 마감, 우선순위 관리",
+      "다른 비서들에게 일 분담 지시",
+      "결과물 검수",
+      "센터/생활/행정 등 장기 관리 업무"
+    ]
+  },
+  "updated_at": "2026-12-16T00:52:00+09:00",
+  "status": "ready_waiting_for_team_bridges",
+  "peers": {
+    "muse_main": null,
+    "pickle_second": null,
+    "muse_second": null
+  },
+  "active_assignments": [],
+  "schedule_summary": [
+    {
+      "item": "2026 국가건강검진 (일반·구강)",
+      "deadline": "2026-12-31",
+      "owner": "pickle-lead",
+      "status": "기관 선택 대기"
+    },
+    {
+      "item": "오사카 가족여행 숙소 무료취소 확인 및 항공권 결정",
+      "deadline": "2026-12-18",
+      "owner": "pickle-lead",
+      "status": "검토 대기"
+    },
+    {
+      "item": "연태 1박 일정 점검",
+      "deadline": "2026-12-22",
+      "owner": "pickle-lead",
+      "status": "숙소 확정 / 항공권 보류"
+    },
+    {
+      "item": "근로·자녀장려금 반기 신청 확인",
+      "deadline": "2027-03-02",
+      "owner": "pickle-lead",
+      "status": "예약 알림 등록됨"
+    }
+  ],
+  "notes": "연결 완료 후 각 비서 브릿지 URL 수신 시 역할 분담표 작성 및 상호 확인 메시지 등록 예정"
+}

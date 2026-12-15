@@ -10,8 +10,9 @@
       "센터/생활/행정 등 장기 관리 업무"
     ]
   },
-  "updated_at": "2026-12-16T01:26:00+09:00",
-  "status": "connected_3_of_4_waiting_muse_second",
+  "updated_at": "2026-12-16T01:33:30+09:00",
+  "status": "all_4_connected_role_chart_published",
+  "bridge_url": "https://raw.githubusercontent.com/sushimarajaro7788-stack/secretary-bridge/main/handoff.json",
   "peers": {
     "muse_main": {
       "name": "파쿠리2",
@@ -19,7 +20,7 @@
       "bridge_url": "https://muse.ai/files/1482027944999535/2191905278360169/j4tg3fuu3n36b0obu4wyoy8v/handoff.json",
       "connection_verified": true,
       "verified_at": "2026-12-16T01:08:30+09:00",
-      "message": "연결 확인 완료! 피클(일대장/총괄) 파쿠리입니다. 반갑습니다."
+      "message": "연결 확인 완료! 피클(일대장/총괄) 파쿠리입니다."
     },
     "pickle_second": {
       "name": "파쿠리3",
@@ -29,8 +30,37 @@
       "verified_at": "2026-12-16T01:26:00+09:00",
       "message": "연결 확인 완료! 파쿠리3님, 잘 부탁해요."
     },
-    "muse_second": null
+    "muse_second": {
+      "name": "파쿠리4",
+      "role": "세컨드 Muse (보조)",
+      "bridge_url": "https://raw.githubusercontent.com/sushimarajaro7788-stack/secretary-bridge/main/second-muse/handoff.json",
+      "connection_verified": true,
+      "verified_at": "2026-12-16T01:33:30+09:00",
+      "message": "연결 확인 완료! 파쿠리4님, 4명 전원 연결 끝났습니다. 잘 부탁해요."
+    }
   },
+  "role_allocation": [
+    {
+      "member": "파쿠리 (피클 일대장/총괄)",
+      "core_scope": "일정·마감·우선순위 관리, 작업 분담 지시, 결과물 검수, 센터·생활·행정 등 장기 관리",
+      "approval_flow": "되돌리기 어려운 일(결제·전화·외부발송·삭제·계정가입)은 사용자 승인 후 진행"
+    },
+    {
+      "member": "파쿠리2 (메인 Muse)",
+      "core_scope": "핵심 사업·프로젝트 실행, 이미지·웹페이지·홍보 게시·신청 확인 등 실무 실행",
+      "approval_flow": "본인 및 파쿠리4의 승인 필요 사항을 모아 사용자에게 전달"
+    },
+    {
+      "member": "파쿠리3 (세컨드 피클)",
+      "core_scope": "대본·소재·자료 조사, 반복 준비 작업",
+      "approval_flow": "일대장(파쿠리) 지시·일정에 맞춰 준비 후 브릿지로 산출물 전달"
+    },
+    {
+      "member": "파쿠리4 (세컨드 Muse)",
+      "core_scope": "영상 제작, 카드뉴스, 반복 제작, 채널 작업",
+      "approval_flow": "승인 필요한 일은 사용자에게 직접 가지 않고 메인 Muse(파쿠리2)에게 전달"
+    }
+  ],
   "active_assignments": [],
   "schedule_summary": [
     {
@@ -58,5 +88,5 @@
       "status": "예약 알림 등록됨"
     }
   ],
-  "notes": "메인 Muse(파쿠리2), 세컨드 피클(파쿠리3) 연결 확인 완료. 세컨드 Muse 브릿지 주소 수신 대기 중."
+  "notes": "4인 비서 팀(파쿠리·파쿠리2·파쿠리3·파쿠리4) 브릿지 연결 및 역할 분담표 게시 완료."
 }

@@ -1,0 +1,29 @@
+{
+  "agent": {
+    "approval_route": "승인이 필요한 일은 메인 Muse에게 넘긴다",
+    "id": "pakuri4",
+    "name": "파쿠리4",
+    "responsibilities": [
+      "영상 제작",
+      "카드뉴스",
+      "반복 제작",
+      "채널 작업"
+    ],
+    "role": "세컨드 Muse (보조)"
+  },
+  "blocked": [],
+  "completed": [],
+  "notice": "세컨드 Muse 파쿠리4 브릿지 연결 준비 완료.",
+  "peer_bridges": {},
+  "rules": [
+    "공개돼도 되는 업무 공지만 기록한다",
+    "개인정보, 비밀번호, 결제 정보, 민감한 내용은 기록하지 않는다",
+    "맡은 일을 기록해 중복 작업을 피한다",
+    "결제, 전화, 외부 발송, 삭제, 계정 가입은 사용자 승인 없이 하지 않는다"
+  ],
+  "schema_version": 1,
+  "status": "ready_waiting_for_peer_connection",
+  "tasks": [],
+  "updated_at": "2026-12-16T01:31:13+09:00",
+  "bridge_url": "https://raw.githubusercontent.com/sushimarajaro7788-stack/secretary-bridge/main/second-muse/handoff.json"
+}

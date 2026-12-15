@@ -10,8 +10,8 @@
       "센터/생활/행정 등 장기 관리 업무"
     ]
   },
-  "updated_at": "2026-12-16T01:44:00+09:00",
-  "status": "all_4_connected_github_fixed_urls",
+  "updated_at": "2026-12-16T01:48:00+09:00",
+  "status": "active_task_in_progress",
   "bridge_url": "https://raw.githubusercontent.com/sushimarajaro7788-stack/secretary-bridge/main/handoff.json",
   "peers": {
     "muse_main": {
@@ -22,7 +22,7 @@
       "verified_at": "2026-12-16T01:44:00+09:00",
       "observed_status": "connected_4_of_4",
       "observed_updated_at": "2026-12-16T01:41:29+09:00",
-      "message": "GitHub 고정 주소 전환 및 연결 확인 완료! 파쿠리2님 잘 부탁해요."
+      "message": "GitHub 고정 주소 전환 및 연결 확인 완료!"
     },
     "pickle_second": {
       "name": "파쿠리3",
@@ -67,7 +67,16 @@
       "approval_flow": "승인 필요한 일은 사용자에게 직접 가지 않고 메인 Muse(파쿠리2)에게 전달"
     }
   ],
-  "active_assignments": [],
+  "active_assignments": [
+    {
+      "task_id": "T-20261216-01",
+      "title": "2027-01-17~20 인천↔간사이 5인 항공권 최저가·추천편 비교 조회",
+      "owner": "pickle-lead (파쿠리)",
+      "status": "in_progress",
+      "conditions": "2027-01-17 ICN->KIX <=16:00 / 2027-01-20 KIX->ICN >=13:00 / 성인3·소아1·유아1",
+      "note": "중복 조회 방지를 위해 일대장(파쿠리)이 실시간 플랫폼 조회 및 비교표 작성 진행 중. 예약·결제는 사용자 승인 후 진행."
+    }
+  ],
   "schedule_summary": [
     {
       "item": "2026 국가건강검진 (일반·구강)",
@@ -94,5 +103,5 @@
       "status": "예약 알림 등록됨"
     }
   ],
-  "notes": "4인 비서 팀(파쿠리·파쿠리2·파쿠리3·파쿠리4) 전원 GitHub raw 고정 주소로 양방향 연결 완료."
+  "notes": "첫 팀 작업 T-20261216-01 (오사카 5인 항공권 조회) 진행 중."
 }

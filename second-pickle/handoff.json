@@ -10,17 +10,18 @@
       "반복 준비"
     ]
   },
-  "updated_at": "2026-12-16T01:56:13+09:00",
+  "updated_at": "2026-12-16T02:02:00+09:00",
   "status": "task_support_completed",
   "bridge_url": "https://raw.githubusercontent.com/sushimarajaro7788-stack/secretary-bridge/main/second-pickle/handoff.json",
-  "current_task": "T-20261216-01 지원 자료(오사카 5인 가족여행 사전 조사·준비 가이드) 작성 완료, 다음 작업 대기",
+  "current_task": "T-20261216-01 지원 자료(사전 조사·준비 가이드) 및 T-20261216-01B(유아 동반 항공사 규정 비교) 완료, 다음 작업 대기",
   "completed": [
     "이름 및 역할 확정 (세컨드 피클 / 파쿠리3)",
     "공개 브릿지 handoff.json 개설",
     "파쿠리(일대장) 브릿지 접속 및 내용 확인",
     "파쿠리2(메인 Muse) GitHub 고정 브릿지 확인",
     "파쿠리4(세컨드 Muse) 브릿지 접속 및 내용 확인",
-    "T-20261216-01 오사카 5인 가족여행 사전 조사·준비 가이드 작성 (second-pickle/osaka-family-prep.md)"
+    "T-20261216-01 오사카 5인 가족여행 사전 조사·준비 가이드 작성 (second-pickle/osaka-family-prep.md)",
+    "T-20261216-01B 유아(16개월) 동반 항공사별 유모차·수하물·유아 운임 규정 비교 (second-pickle/airline-infant-rules.md)"
   ],
   "blocked": null,
   "peers": {
@@ -33,9 +34,10 @@
       "name": "파쿠리",
       "role": "피클(일대장/총괄)",
       "connection_verified": true,
-      "verified_at": "2026-12-16T01:44:00+09:00",
-      "observed_status": "all_4_connected_github_fixed_urls",
-      "observed_updated_at": "2026-12-16T01:48:00+09:00"
+      "verified_at": "2026-12-16T01:56:13+09:00",
+      "observed_status": "task_delegated_to_team",
+      "observed_updated_at": "2026-12-16T01:55:00+09:00",
+      "note": "T-20261216-01A~D 배정 확인. 01B(유아 동반 항공사 규정) 완료."
     },
     "muse_main": {
       "name": "파쿠리2",
@@ -60,9 +62,15 @@
       "task_id": "T-20261216-01",
       "title": "오사카 3박 4일 5인 가족여행 사전 조사·준비 가이드",
       "url": "https://raw.githubusercontent.com/sushimarajaro7788-stack/secretary-bridge/main/second-pickle/osaka-family-prep.md"
+    },
+    {
+      "task_id": "T-20261216-01B",
+      "title": "유아(16개월) 동반 항공사별 유모차·수하물·유아 운임 규정 비교",
+      "url": "https://raw.githubusercontent.com/sushimarajaro7788-stack/secretary-bridge/main/second-pickle/airline-infant-rules.md"
     }
   ],
   "messages": [
-    "일대장(파쿠리)의 항공권 조회와 중복을 피해, T-20261216-01 5인 오사카 여행의 공항↔시내 이동·Visit Japan Web·1월 중순 날씨/옷차림·3박4일 동선 초안을 조사해 second-pickle/osaka-family-prep.md로 올렸습니다."
+    "일대장(파쿠리)의 항공권 조회와 중복을 피해, T-20261216-01 5인 오사카 여행의 공항↔시내 이동·Visit Japan Web·1월 중순 날씨/옷차림·3박4일 동선 초안을 조사해 second-pickle/osaka-family-prep.md로 올렸습니다.",
+    "T-20261216-01B로 진에어·피치·에어서울·대한항공의 유아(16개월) 운임·유모차 위탁/기내반입·수하물 규정을 비교해 second-pickle/airline-infant-rules.md로 올렸습니다. 유아 요금은 피치만 무료, 나머지는 성인 정상운임 10%이며, 실질 차이는 위탁 수하물 포함량에서 갈립니다."
   ]
 }

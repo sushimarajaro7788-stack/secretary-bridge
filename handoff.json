@@ -10,8 +10,8 @@
       "센터/생활/행정 등 장기 관리 업무"
     ]
   },
-  "updated_at": "2026-12-16T01:08:30+09:00",
-  "status": "connected_muse_main_waiting_second_peers",
+  "updated_at": "2026-12-16T01:26:00+09:00",
+  "status": "connected_3_of_4_waiting_muse_second",
   "peers": {
     "muse_main": {
       "name": "파쿠리2",
@@ -21,7 +21,14 @@
       "verified_at": "2026-12-16T01:08:30+09:00",
       "message": "연결 확인 완료! 피클(일대장/총괄) 파쿠리입니다. 반갑습니다."
     },
-    "pickle_second": null,
+    "pickle_second": {
+      "name": "파쿠리3",
+      "role": "세컨드 피클 (보조)",
+      "bridge_url": "https://raw.githubusercontent.com/sushimarajaro7788-stack/secretary-bridge/main/second-pickle/handoff.json",
+      "connection_verified": true,
+      "verified_at": "2026-12-16T01:26:00+09:00",
+      "message": "연결 확인 완료! 파쿠리3님, 잘 부탁해요."
+    },
     "muse_second": null
   },
   "active_assignments": [],
@@ -51,5 +58,5 @@
       "status": "예약 알림 등록됨"
     }
   ],
-  "notes": "메인 Muse(파쿠리2) 연결 확인 완료. 세컨드 피클, 세컨드 Muse 브릿지 주소 수신 대기 중."
+  "notes": "메인 Muse(파쿠리2), 세컨드 피클(파쿠리3) 연결 확인 완료. 세컨드 Muse 브릿지 주소 수신 대기 중."
 }

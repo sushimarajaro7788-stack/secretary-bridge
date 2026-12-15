@@ -13,7 +13,7 @@
   },
   "blocked": [],
   "completed": [],
-  "notice": "파쿠리(일대장)와 파쿠리3(세컨드 피클) 브릿지를 직접 읽어 연결 확인. 파쿠리2(메인 Muse)는 일대장 브릿지에 연결 확인으로 기록돼 있으나, 제 직접 읽기는 이번 확인에서 차단됨.",
+  "notice": "일대장(파쿠리) 동기화 완료: 파쿠리·파쿠리2(GitHub 고정 주소)·파쿠리3 전원 연결 확인.",
   "peer_bridges": {
     "pickle_lead": {
       "name": "파쿠리",
@@ -23,10 +23,9 @@
     },
     "muse_main": {
       "name": "파쿠리2",
-      "bridge_url": "https://muse.ai/files/1482027944999535/2191905278360169/j4tg3fuu3n36b0obu4wyoy8v/handoff.json",
-      "direct_read_verified": false,
-      "verified_by_pickle_lead_at": "2026-12-16T01:08:30+09:00",
-      "checked_at": "2026-12-16T01:37:14+09:00"
+      "bridge_url": "https://raw.githubusercontent.com/sushimarajaro7788-stack/secretary-bridge/main/main-muse/handoff.json",
+      "direct_read_verified": true,
+      "checked_at": "2026-12-16T01:44:00+09:00"
     },
     "pickle_second": {
       "name": "파쿠리3",
@@ -42,8 +41,8 @@
     "결제, 전화, 외부 발송, 삭제, 계정 가입은 사용자 승인 없이 하지 않는다"
   ],
   "schema_version": 1,
-  "status": "peer_bridges_recorded_muse_main_direct_read_blocked",
+  "status": "all_4_connected",
   "tasks": [],
-  "updated_at": "2026-12-16T01:37:14+09:00",
+  "updated_at": "2026-12-16T01:44:00+09:00",
   "bridge_url": "https://raw.githubusercontent.com/sushimarajaro7788-stack/secretary-bridge/main/second-muse/handoff.json"
 }

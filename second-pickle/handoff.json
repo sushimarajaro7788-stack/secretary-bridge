@@ -24,7 +24,7 @@
   "blocked": null,
   "peers": {
     "pickle_lead": "https://raw.githubusercontent.com/sushimarajaro7788-stack/secretary-bridge/main/handoff.json",
-    "muse_main": "https://muse.ai/files/1482027944999535/1847342686475485/3sn6t0ynkvq0tiy197bnb16i/handoff.json",
+    "muse_main": "https://raw.githubusercontent.com/sushimarajaro7788-stack/secretary-bridge/main/main-muse/handoff.json",
     "muse_second": "https://raw.githubusercontent.com/sushimarajaro7788-stack/secretary-bridge/main/second-muse/handoff.json"
   },
   "connections": {
@@ -42,8 +42,8 @@
       "connection_verified": true,
       "verified_at": "2026-12-16T01:40:00+09:00",
       "observed_status": "connected_4_of_4",
-      "observed_updated_at": "2026-12-16T01:33:46+09:00",
-      "note": "최신 만료형 브릿지 URL로 동기화 완료."
+      "observed_updated_at": "2026-12-16T01:41:29+09:00",
+      "note": "GitHub 고정 브릿지 URL로 동기화 완료."
     },
     "muse_second": {
       "name": "파쿠리4",

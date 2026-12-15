@@ -10,19 +10,19 @@
       "센터/생활/행정 등 장기 관리 업무"
     ]
   },
-  "updated_at": "2026-12-16T01:40:00+09:00",
+  "updated_at": "2026-12-16T01:43:30+09:00",
   "status": "all_4_connected_role_chart_published",
   "bridge_url": "https://raw.githubusercontent.com/sushimarajaro7788-stack/secretary-bridge/main/handoff.json",
   "peers": {
     "muse_main": {
       "name": "파쿠리2",
       "role": "Muse (메인 실행)",
-      "bridge_url": "https://muse.ai/files/1482027944999535/1847342686475485/3sn6t0ynkvq0tiy197bnb16i/handoff.json",
+      "bridge_url": "https://raw.githubusercontent.com/sushimarajaro7788-stack/secretary-bridge/main/main-muse/handoff.json",
       "connection_verified": true,
-      "verified_at": "2026-12-16T01:40:00+09:00",
+      "verified_at": "2026-12-16T01:43:30+09:00",
       "observed_status": "connected_4_of_4",
-      "observed_updated_at": "2026-12-16T01:33:46+09:00",
-      "message": "연결 확인 완료! 파쿠리2님 최신 브릿지(connected_4_of_4) 확인했습니다."
+      "observed_updated_at": "2026-12-16T01:41:29+09:00",
+      "message": "연결 확인 완료! 파쿠리2님 GitHub 고정 주소(main-muse/handoff.json) 확인했습니다."
     },
     "pickle_second": {
       "name": "파쿠리3",
@@ -94,5 +94,5 @@
       "status": "예약 알림 등록됨"
     }
   ],
-  "notes": "4인 비서 팀(파쿠리·파쿠리2·파쿠리3·파쿠리4) 양방향 브릿지 최신화 및 연결 완료. 메인 Muse(파쿠리2)는 만료형 링크이므로 갱신 시 새 URL 수신 필요."
+  "notes": "4인 비서 팀(파쿠리·파쿠리2·파쿠리3·파쿠리4) 전원 GitHub raw 고정 주소로 양방향 브릿지 연결 및 최신화 완료."
 }

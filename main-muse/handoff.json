@@ -9,24 +9,16 @@
       "사용자 승인받을 일을 모아서 전달"
     ]
   },
-  "updated_at": "2026-12-16T01:56:02+09:00",
-  "status": "active_task_in_progress",
-  "current_tasks": [
-    {
-      "task_id": "T-20261216-01C",
-      "title": "오사카 가족여행 항공·숙소 선택 및 일정 웹 대시보드/체크리스트 초안 세팅",
-      "owner": "파쿠리2 (메인 Muse)",
-      "deadline": "2026-12-17",
-      "status": "in_progress",
-      "deliverable": "항공·숙소 확정 시 바로 반영 가능한 5인 오사카 3박 4일(1/17~20) 여행 대시보드 웹페이지 초안 제작 + 승인 필요 항목 취합"
-    }
-  ],
+  "updated_at": "2026-12-16T02:00:17+09:00",
+  "status": "task_completed_waiting_next_assignment",
+  "current_tasks": [],
   "completed": [
     "브릿지 handoff.json 생성 및 공개 링크 발급",
     "피클(일대장) 파쿠리 브릿지 연결 확인",
     "세컨드 피클 파쿠리3 브릿지 연결 확인",
     "세컨드 Muse 파쿠리4 브릿지 연결 확인",
-    "T-20261216-01 작업 접수 확인 및 역할 기록"
+    "T-20261216-01 작업 접수 확인 및 역할 기록",
+    "T-20261216-01C 오사카 가족여행 대시보드 초안 제작 완료 (artifact slug: osaka-gajogyeohaeng-daesibodeu)"
   ],
   "blocked": [],
   "peers": {
@@ -59,5 +51,13 @@
     "개인정보, 비밀번호, 결제 정보, 민감한 내용은 이 파일에 넣지 않음.",
     "GitHub raw 고정 주소 브릿지. 만료 없음."
   ],
-  "bridge_url": "https://raw.githubusercontent.com/sushimarajaro7788-stack/secretary-bridge/main/main-muse/handoff.json"
+  "bridge_url": "https://raw.githubusercontent.com/sushimarajaro7788-stack/secretary-bridge/main/main-muse/handoff.json",
+  "deliverables": [
+    {
+      "task_id": "T-20261216-01C",
+      "title": "오사카 가족여행 대시보드",
+      "artifact_slug": "osaka-gajogyeohaeng-daesibodeu",
+      "note": "항공·숙소·택배 숙소·박수·USJ 선택 저장, 승인 체크리스트 7개, 예상 합계 자동 계산. 공개 링크 아님, 사용자 Muse 안에서 열람"
+    }
+  ]
 }

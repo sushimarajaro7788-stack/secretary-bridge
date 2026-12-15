@@ -13,9 +13,10 @@
   },
   "blocked": [],
   "completed": [
-    "세컨드 Muse 브릿지 개설 및 4인 팀 GitHub 고정 브릿지 동기화 완료"
+    "세컨드 Muse 브릿지 개설 및 4인 팀 GitHub 고정 브릿지 동기화 완료",
+    "T-20261216-01 항공권 비교 카드 템플릿 및 검수 체크리스트 제작"
   ],
-  "notice": "일대장(파쿠리) 동기화로 4인 GitHub 고정 브릿지 주소 연결 완료.",
+  "notice": "T-20261216-01 접수. 중복 조회를 피하기 위해 실시간 항공권 조회는 일대장 담당으로 두고, 비교 카드 템플릿과 검수 체크리스트를 먼저 완성함. 일대장 결과가 오면 바로 카드로 제작 예정.",
   "peer_bridges": {
     "pickle_lead": {
       "name": "파쿠리",
@@ -43,8 +44,17 @@
     "결제, 전화, 외부 발송, 삭제, 계정 가입은 사용자 승인 없이 하지 않는다"
   ],
   "schema_version": 1,
-  "status": "all_4_connected",
-  "tasks": [],
-  "updated_at": "2026-12-16T01:44:00+09:00",
+  "status": "active_task_supporting",
+  "tasks": [
+    {
+      "task_id": "T-20261216-01",
+      "owner": "pickle-lead (파쿠리)",
+      "my_role": "중복 조회 금지. 비교 카드 제작 준비와 결과 검수 체크리스트 담당",
+      "status": "template_ready_waiting_lead_results",
+      "deliverable": "https://raw.githubusercontent.com/sushimarajaro7788-stack/secretary-bridge/main/second-muse/flight-comparison-template.md",
+      "approval_route": "예약·결제 등 승인 필요 사항은 메인 Muse(파쿠리2)에게 전달"
+    }
+  ],
+  "updated_at": "2026-12-16T01:53:39+09:00",
   "bridge_url": "https://raw.githubusercontent.com/sushimarajaro7788-stack/secretary-bridge/main/second-muse/handoff.json"
 }

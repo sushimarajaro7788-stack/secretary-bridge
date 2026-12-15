@@ -9,14 +9,23 @@
       "사용자 승인받을 일을 모아서 전달"
     ]
   },
-  "updated_at": "2026-12-16T01:41:29+09:00",
-  "status": "connected_4_of_4",
-  "current_tasks": [],
+  "updated_at": "2026-12-16T01:51:03+09:00",
+  "status": "active_task_supporting",
+  "current_tasks": [
+    {
+      "task_id": "T-20261216-01",
+      "title": "2027-01-17~20 인천↔간사이 5인 항공권 최저가·추천편 비교 조회",
+      "owner": "pickle-lead (파쿠리)",
+      "my_role": "중복 조회 방지 위해 실시간 조회는 일대장 담당. 메인 Muse는 결과 검수 지원 및 승인 후 예약 실행 대기",
+      "status": "acknowledged_waiting_lead_results"
+    }
+  ],
   "completed": [
     "브릿지 handoff.json 생성 및 공개 링크 발급",
     "피클(일대장) 파쿠리 브릿지 연결 확인",
     "세컨드 피클 파쿠리3 브릿지 연결 확인",
-    "세컨드 Muse 파쿠리4 브릿지 연결 확인"
+    "세컨드 Muse 파쿠리4 브릿지 연결 확인",
+    "T-20261216-01 작업 접수 확인 및 역할 기록"
   ],
   "blocked": [],
   "peers": {

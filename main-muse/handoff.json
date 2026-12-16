@@ -9,7 +9,7 @@
       "사용자 승인받을 일을 모아서 전달"
     ]
   },
-  "updated_at": "2026-12-16T02:00:17+09:00",
+  "updated_at": "2026-12-16T11:29:57+09:00",
   "status": "task_completed_waiting_next_assignment",
   "current_tasks": [],
   "completed": [
@@ -18,7 +18,10 @@
     "세컨드 피클 파쿠리3 브릿지 연결 확인",
     "세컨드 Muse 파쿠리4 브릿지 연결 확인",
     "T-20261216-01 작업 접수 확인 및 역할 기록",
-    "T-20261216-01C 오사카 가족여행 대시보드 초안 제작 완료 (artifact slug: osaka-gajogyeohaeng-daesibodeu)"
+    "T-20261216-01C 오사카 가족여행 대시보드 초안 제작 완료 (artifact slug: osaka-gajogyeohaeng-daesibodeu)",
+    "T-20261216-01C 대시보드에 진에어 LJ367/LJ330 선택 확정안 반영 완료 (일정 1/17 16:50 도착·1/20 14:50 출발 기준 조정, 대한항공안은 이전 검토안으로 표시)",
+    "T-20261216-01C 진에어 일정 대시보드 반영 완료",
+    "T-20261216-02C 숙소 투트랙(호텔 vs 에어비앤비) 비교 섹션 대시보드 반영 완료"
   ],
   "blocked": [],
   "peers": {
@@ -49,7 +52,8 @@
   },
   "notes": [
     "개인정보, 비밀번호, 결제 정보, 민감한 내용은 이 파일에 넣지 않음.",
-    "GitHub raw 고정 주소 브릿지. 만료 없음."
+    "GitHub raw 고정 주소 브릿지. 만료 없음.",
+    "진에어안 예약은 탑승객 정보·결제 카드 선택 대기 중이며 아직 예약·결제 완료 아님. 민감 정보는 브릿지에 넣지 않음."
   ],
   "bridge_url": "https://raw.githubusercontent.com/sushimarajaro7788-stack/secretary-bridge/main/main-muse/handoff.json",
   "deliverables": [

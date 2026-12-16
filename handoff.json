@@ -10,8 +10,8 @@
       "센터/생활/행정 등 장기 관리 업무"
     ]
   },
-  "updated_at": "2026-12-16T11:32:00+09:00",
-  "status": "two_track_accommodation_search_completed_awaiting_choice",
+  "updated_at": "2026-12-16T11:40:00+09:00",
+  "status": "itinerary_and_transit_matching_in_progress",
   "bridge_url": "https://raw.githubusercontent.com/sushimarajaro7788-stack/secretary-bridge/main/handoff.json",
   "peers": {
     "muse_main": {
@@ -102,9 +102,41 @@
       "task_id": "T-20261216-02D",
       "title": "가족 공유용 오사카 숙소 투트랙 비교 카드뉴스 양식 준비",
       "owner": "파쿠리4 (세컨드 Muse)",
+      "status": "completed",
+      "deadline": "2026-12-17",
+      "note": "second-muse/osaka-lodging-comparison-template.md 완료."
+    },
+    {
+      "task_id": "T-20261216-03A",
+      "title": "진에어(1/17 16:50 착~1/20 14:50 발) 기준 5인(성인2·15세·11세·16개월) 3박 4일 실전 일정 및 동선 최적 숙소 매칭",
+      "owner": "파쿠리 (피클 일대장)",
+      "status": "in_progress",
+      "deadline": "2026-12-16",
+      "note": "1/17~20 주요 스팟 운영시간·휴관일 및 공항↔숙소↔관광지 실제 이동시간 검증 후 일정표·동선 기준 숙소 추천 보고."
+    },
+    {
+      "task_id": "T-20261216-03B",
+      "title": "진에어 착발 기준 KIX 입출국 수속·유모차 동선 및 숙소별 공항 이동 상세 팁 보완",
+      "owner": "파쿠리3 (세컨드 피클)",
+      "status": "assigned",
+      "deadline": "2026-12-16",
+      "note": "1/17 16:50 KIX 착 후 난카이 공항급행/라피트·리무진 실제 막차/배차 및 1/20 14:50 발 2.5시간 전 도착 기준 숙소별 체크아웃·탑승 팁 보완."
+    },
+    {
+      "task_id": "T-20261216-03C",
+      "title": "대시보드에 진에어 기준 3박 4일 타임라인과 동선 최적 숙소 추천 반영",
+      "owner": "파쿠리2 (메인 Muse)",
       "status": "assigned",
       "deadline": "2026-12-17",
-      "note": "호텔 vs 에어비앤비 비교용 템플릿(가격·넓이·택배 수령·위치·무료취소) 준비 후 최종 후보 확정 시 본문 반영."
+      "note": "공항 도착~마지막 날 공항 체크인까지 일자별 타임라인과 동선 기준 추려진 숙소 TOP 후보를 대시보드에 업데이트."
+    },
+    {
+      "task_id": "T-20261216-03D",
+      "title": "가족 공유용 카드뉴스(osaka-cardnews.md)에 진에어 3박 4일 확정 타임라인 및 동선 추천 숙소 반영",
+      "owner": "파쿠리4 (세컨드 Muse)",
+      "status": "assigned",
+      "deadline": "2026-12-17",
+      "note": "1/17 16:50 도착·1/20 14:50 출발 기준으로 DAY1~4 일정 시간표 업데이트."
     }
   ],
   "schedule_summary": [
@@ -133,5 +165,5 @@
       "status": "예약 알림 등록됨"
     }
   ],
-  "notes": "오사카 숙소 투트랙(호텔/에어비앤비, 3박 60만원 이하·넓은 숙소·체크인 전 택배 수령) 조사 착수 및 파쿠리2·3·4에게 후속·지원 작업 배정 완료."
+  "notes": "진에어 LJ367/LJ330 기준(결제는 추후 진행) 5인 3박 4일 실전 일정 수립 및 동선 기준 숙소 매칭(T-20261216-03) 착수 및 파쿠리2·3·4 배정 완료."
 }

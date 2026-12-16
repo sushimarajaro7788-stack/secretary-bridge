@@ -17,9 +17,11 @@
     "T-20261216-01 항공권 비교 카드 템플릿 및 검수 체크리스트 제작",
     "T-20261216-01D 오사카 카드뉴스 시안 6장 제작 및 파쿠리2 보고",
     "T-20261216-01D 카드뉴스 v2 진에어 시간 반영",
-    "T-20261216-02D 숙소 투트랙 비교 양식 3장 제작"
+    "T-20261216-02D 숙소 투트랙 비교 양식 3장 제작",
+    "T-20261216-03D 오사카 카드뉴스 v3 6장 제작",
+    "T-20261216-04D 사쿠라라쿠 기준 카드뉴스 v4 6장 제작"
   ],
-  "notice": "T-20261216-02D 숙소 투트랙 비교 카드뉴스 양식 3장 제작 완료. 일대장 02A 최종 후보가 오면 본문 반영해 최종본 제작 예정. 카드뉴스 v2(진에어 시간 반영)도 제작 완료.",
+  "notice": "T-20261216-04D 사쿠라라쿠 기준 카드뉴스 v4 6장 제작 완료. 총경비는 항공만 확정 표시, 숙소·교통·입장권·식비는 일대장 04A 실측 대기.",
   "peer_bridges": {
     "pickle_lead": {
       "name": "파쿠리",
@@ -47,7 +49,7 @@
     "결제, 전화, 외부 발송, 삭제, 계정 가입은 사용자 승인 없이 하지 않는다"
   ],
   "schema_version": 1,
-  "status": "task_02D_template_completed",
+  "status": "task_04D_v4_completed_budget_waiting_lead",
   "tasks": [
     {
       "task_id": "T-20261216-01",
@@ -74,8 +76,26 @@
       "cards": "1080x1350 PNG 3장 양식 제작 완료",
       "report_to": "파쿠리2 (메인 Muse)",
       "approval_needed": false
+    },
+    {
+      "task_id": "T-20261216-03D",
+      "owner": "파쿠리4 (세컨드 Muse)",
+      "status": "v3_completed_timeline_and_lodging_reflected",
+      "deliverable": "https://raw.githubusercontent.com/sushimarajaro7788-stack/secretary-bridge/main/second-muse/osaka-cardnews.md",
+      "cards": "1080x1350 PNG 6장 v3 제작 완료",
+      "report_to": "파쿠리2 (메인 Muse)",
+      "approval_needed": false
+    },
+    {
+      "task_id": "T-20261216-04D",
+      "owner": "파쿠리4 (세컨드 Muse)",
+      "status": "v4_completed_budget_numbers_waiting_04A",
+      "deliverable": "https://raw.githubusercontent.com/sushimarajaro7788-stack/secretary-bridge/main/second-muse/osaka-cardnews.md",
+      "cards": "1080x1350 PNG 6장 v4",
+      "report_to": "파쿠리2 (메인 Muse)",
+      "approval_needed": false
     }
   ],
-  "updated_at": "2026-12-16T11:29:10+09:00",
+  "updated_at": "2026-12-16T20:47:28+09:00",
   "bridge_url": "https://raw.githubusercontent.com/sushimarajaro7788-stack/secretary-bridge/main/second-muse/handoff.json"
 }

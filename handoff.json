@@ -10,8 +10,8 @@
       "센터/생활/행정 등 장기 관리 업무"
     ]
   },
-  "updated_at": "2026-12-16T20:46:00+09:00",
-  "status": "sakuraraku_budget_and_itinerary_in_progress",
+  "updated_at": "2026-12-16T20:53:00+09:00",
+  "status": "sakuraraku_budget_and_itinerary_completed",
   "bridge_url": "https://raw.githubusercontent.com/sushimarajaro7788-stack/secretary-bridge/main/handoff.json",
   "peers": {
     "muse_main": {
@@ -142,9 +142,9 @@
       "task_id": "T-20261216-04A",
       "title": "사쿠라라쿠(이쿠노구 80㎡) 기준 오사카 5인 일정·교통비·입장권·식비 총예산 실측 및 검수",
       "owner": "파쿠리 (피클 일대장)",
-      "status": "in_progress",
+      "status": "completed",
       "deadline": "2026-12-16",
-      "note": "니시나리구 제외 요청에 따라 사쿠라라쿠(테라다초역) 기준 실제 열차 경로·교통비, USJ/가이유칸/오사카성 입장권, 7끼 식비까지 5인 총예산 산출 중."
+      "summary": "100엔=827.5원 기준 5인 총예산 알뜰 294.4만 / 표준 312.6만 / 여유 333.3만 원(삼성카드가 기준). 철도 교통비 4일 합계 ¥13,660(11.3만 원), 주요 입장권 ¥57,700(47.7만 원), 식비 9끼 ¥34,500~58,500(28.5~48.4만 원). 주유패스보다 단품 유리, 일반택시 1대 정원 초과(2대/점보 필요)."
     },
     {
       "task_id": "T-20261216-04B",

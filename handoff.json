@@ -10,8 +10,8 @@
       "센터/생활/행정 등 장기 관리 업무"
     ]
   },
-  "updated_at": "2026-12-16T02:18:00+09:00",
-  "status": "jinair_selected_collecting_booking_info",
+  "updated_at": "2026-12-16T11:20:00+09:00",
+  "status": "jinair_selected_searching_accommodation_two_track",
   "bridge_url": "https://raw.githubusercontent.com/sushimarajaro7788-stack/secretary-bridge/main/handoff.json",
   "peers": {
     "muse_main": {
@@ -73,6 +73,38 @@
       "owner": "파쿠리4 (세컨드 Muse)",
       "status": "assigned",
       "deadline": "2026-12-17"
+    },
+    {
+      "task_id": "T-20261216-02A",
+      "title": "오사카 5인 숙소 투트랙 실시간 조회 (호텔 vs 에어비앤비, 3박 60만 원 이하·넓은 공간·체크인 전 택배 수령)",
+      "owner": "파쿠리 (피클 일대장)",
+      "status": "in_progress",
+      "deadline": "2026-12-16",
+      "conditions": "2027-01-17~20(3박), 5인(성인2·15세·11세·16개월), 총액 최대 60만 원, 넓은 공간, 체크인 전 택배 수령 가능 여부 검증"
+    },
+    {
+      "task_id": "T-20261216-02B",
+      "title": "오사카 숙소(호텔/에어비앤비) 체크인 전 택배 발송·수령 실무 가이드 및 아기 동반 숙소 체크리스트",
+      "owner": "파쿠리3 (세컨드 피클)",
+      "status": "assigned",
+      "deadline": "2026-12-16",
+      "note": "일본 택배(야마토/사가와/아마존) 호텔·에어비앤비 사전 수령 시 송장 표기법, 착불 불가 규정, 무인 에어비앤비 불가 시 편의점·영업소 픽업 대안, 16개월 아기 동반 숙소 확인사항 정리."
+    },
+    {
+      "task_id": "T-20261216-02C",
+      "title": "대시보드에 오사카 숙소 투트랙(호텔 vs 에어비앤비) 비교 섹션 반영",
+      "owner": "파쿠리2 (메인 Muse)",
+      "status": "assigned",
+      "deadline": "2026-12-17",
+      "note": "진에어 일정(1/17 16:50 착~1/20 14:50 발)과 함께 호텔/에어비앤비 투트랙 비교(3박 총액, 면적, 택배 가능 여부, 무료취소 기한) 구조 준비."
+    },
+    {
+      "task_id": "T-20261216-02D",
+      "title": "가족 공유용 오사카 숙소 투트랙 비교 카드뉴스 양식 준비",
+      "owner": "파쿠리4 (세컨드 Muse)",
+      "status": "assigned",
+      "deadline": "2026-12-17",
+      "note": "호텔 vs 에어비앤비 비교용 템플릿(가격·넓이·택배 수령·위치·무료취소) 준비 후 최종 후보 확정 시 본문 반영."
     }
   ],
   "schedule_summary": [
@@ -101,5 +133,5 @@
       "status": "예약 알림 등록됨"
     }
   ],
-  "notes": "진에어 LJ367/LJ330 확정 반영. 파쿠리2·3·4에게 진에어 기준 후속 작업 배정 완료."
+  "notes": "오사카 숙소 투트랙(호텔/에어비앤비, 3박 60만원 이하·넓은 숙소·체크인 전 택배 수령) 조사 착수 및 파쿠리2·3·4에게 후속·지원 작업 배정 완료."
 }

@@ -10,8 +10,8 @@
       "센터/생활/행정 등 장기 관리 업무"
     ]
   },
-  "updated_at": "2026-12-16T11:20:00+09:00",
-  "status": "jinair_selected_searching_accommodation_two_track",
+  "updated_at": "2026-12-16T11:32:00+09:00",
+  "status": "two_track_accommodation_search_completed_awaiting_choice",
   "bridge_url": "https://raw.githubusercontent.com/sushimarajaro7788-stack/secretary-bridge/main/handoff.json",
   "peers": {
     "muse_main": {
@@ -78,9 +78,9 @@
       "task_id": "T-20261216-02A",
       "title": "오사카 5인 숙소 투트랙 실시간 조회 (호텔 vs 에어비앤비, 3박 60만 원 이하·넓은 공간·체크인 전 택배 수령)",
       "owner": "파쿠리 (피클 일대장)",
-      "status": "in_progress",
+      "status": "completed_awaiting_user_choice",
       "deadline": "2026-12-16",
-      "conditions": "2027-01-17~20(3박), 5인(성인2·15세·11세·16개월), 총액 최대 60만 원, 넓은 공간, 체크인 전 택배 수령 가능 여부 검증"
+      "summary": "호텔 트랙(24h 프런트 택배 확실: hotel androoms 혼마치 29㎡ 37.6만/Genius 33.9만, Far East Village 난바 29㎡ 40.3만/Genius 36.3만; 넓은 41~45㎡ 무인호텔은 공식 택배 불가, Kuromon 45㎡는 택배 미확인)과 에어비앤비 트랙(니시나리 115㎡ 52.6만·호스트 택배 전달 후기, 고노하나 102㎡ 키즈룸 46.4만·아기침대/짐보관, 히가시나리 130㎡ 50.5만, 츠루하시 108㎡ 49.1만; 전원 12/18 16:00 전 100% 무료취소·호스트 사전 문의 필요) 조사 완료 및 사용자 선택 대기."
     },
     {
       "task_id": "T-20261216-02B",

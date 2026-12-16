@@ -10,8 +10,8 @@
       "센터/생활/행정 등 장기 관리 업무"
     ]
   },
-  "updated_at": "2026-12-16T11:57:00+09:00",
-  "status": "itinerary_and_transit_matching_completed",
+  "updated_at": "2026-12-16T20:46:00+09:00",
+  "status": "sakuraraku_budget_and_itinerary_in_progress",
   "bridge_url": "https://raw.githubusercontent.com/sushimarajaro7788-stack/secretary-bridge/main/handoff.json",
   "peers": {
     "muse_main": {
@@ -137,6 +137,38 @@
       "status": "assigned",
       "deadline": "2026-12-17",
       "note": "1/17 16:50 도착·1/20 14:50 출발 기준으로 DAY1~4 일정 시간표 업데이트."
+    },
+    {
+      "task_id": "T-20261216-04A",
+      "title": "사쿠라라쿠(이쿠노구 80㎡) 기준 오사카 5인 일정·교통비·입장권·식비 총예산 실측 및 검수",
+      "owner": "파쿠리 (피클 일대장)",
+      "status": "in_progress",
+      "deadline": "2026-12-16",
+      "note": "니시나리구 제외 요청에 따라 사쿠라라쿠(테라다초역) 기준 실제 열차 경로·교통비, USJ/가이유칸/오사카성 입장권, 7끼 식비까지 5인 총예산 산출 중."
+    },
+    {
+      "task_id": "T-20261216-04B",
+      "title": "사쿠라라쿠 체크아웃(10:00) 후 텐노지역 코인라커·짐 보관 및 테라다초↔텐노지 유모차·택시 이동 팁 정리",
+      "owner": "파쿠리3 (세컨드 피클)",
+      "status": "assigned",
+      "deadline": "2026-12-17",
+      "note": "사쿠라라쿠는 체크아웃 10:00 & 역 도보 12~13분. 유모차 동반 5인 가족의 테라다초역/텐노지역 택시·엘리베이터·대형 코인라커 활용 팁 정리."
+    },
+    {
+      "task_id": "T-20261216-04C",
+      "title": "오사카 가족여행 대시보드에 사쿠라라쿠 기준 일정·교통·식비 총예산표 섹션 반영",
+      "owner": "파쿠리2 (메인 Muse)",
+      "status": "assigned",
+      "deadline": "2026-12-17",
+      "note": "항공+숙소+교통비+입장권+식비 항목별 예산표 및 사쿠라라쿠 3박 4일 일정 업데이트."
+    },
+    {
+      "task_id": "T-20261216-04D",
+      "title": "가족 공유용 카드뉴스에 사쿠라라쿠 기준 일정 및 예상 총경비 요약 반영",
+      "owner": "파쿠리4 (세컨드 Muse)",
+      "status": "assigned",
+      "deadline": "2026-12-17",
+      "note": "사쿠라라쿠 기준 3박 4일 일정과 5인 총예산 요약 카드뉴스 업데이트."
     }
   ],
   "schedule_summary": [

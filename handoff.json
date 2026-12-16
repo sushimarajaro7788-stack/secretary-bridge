@@ -10,8 +10,8 @@
       "센터/생활/행정 등 장기 관리 업무"
     ]
   },
-  "updated_at": "2026-12-16T11:40:00+09:00",
-  "status": "itinerary_and_transit_matching_in_progress",
+  "updated_at": "2026-12-16T11:57:00+09:00",
+  "status": "itinerary_and_transit_matching_completed",
   "bridge_url": "https://raw.githubusercontent.com/sushimarajaro7788-stack/secretary-bridge/main/handoff.json",
   "peers": {
     "muse_main": {
@@ -110,9 +110,9 @@
       "task_id": "T-20261216-03A",
       "title": "진에어(1/17 16:50 착~1/20 14:50 발) 기준 5인(성인2·15세·11세·16개월) 3박 4일 실전 일정 및 동선 최적 숙소 매칭",
       "owner": "파쿠리 (피클 일대장)",
-      "status": "in_progress",
+      "status": "completed",
       "deadline": "2026-12-16",
-      "note": "1/17~20 주요 스팟 운영시간·휴관일 및 공항↔숙소↔관광지 실제 이동시간 검증 후 일정표·동선 기준 숙소 추천 보고."
+      "summary": "1/18(월) 니시노마루 정원 휴원으로 DAY2 USJ(09:00~20:00), DAY3 오사카성+가이유칸+덴포잔 배치 확정. 동선 1위 에어비앤비=니시나리 115㎡(텐가차야 KIX 직통 40분·19:15 숙소 착·호스트 택배 후기), 호텔=hotel androoms 혼마치(시내 최강·공식 택배)·쿠로몬 로얄 니혼바시(균형 최고·택배 미확인). 고노하나 102㎡는 가스가데가 버스정류장(실제 역 치도리바시 도보12분·KIX 80분)으로 아기 동반 동선 불리 확인."
     },
     {
       "task_id": "T-20261216-03B",

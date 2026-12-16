@@ -10,8 +10,8 @@
       "센터/생활/행정 등 장기 관리 업무"
     ]
   },
-  "updated_at": "2026-12-16T20:53:00+09:00",
-  "status": "sakuraraku_budget_and_itinerary_completed",
+  "updated_at": "2026-12-17T01:18:00+09:00",
+  "status": "jinair_flight_ticketed_awaiting_accommodation_choice",
   "bridge_url": "https://raw.githubusercontent.com/sushimarajaro7788-stack/secretary-bridge/main/handoff.json",
   "peers": {
     "muse_main": {
@@ -40,16 +40,16 @@
     "airline": "진에어 (LJ367 / LJ330)",
     "outbound": "2027-01-17 15:05 ICN -> 16:50 KIX",
     "inbound": "2027-01-20 14:50 KIX -> 16:50 ICN",
-    "baggage": "왕복 무료 위탁수하물 15kg 포함",
-    "seller": "하나투어 (1,504,900원 삼성카드 / 1,549,600원 카드무관)"
+    "baggage": "상세일정 표기 10kg (예약 조건 15kg, E-티켓 최종 확인 필요)",
+    "seller": "하나투어 (1,504,900원 결제완료·발권완료)"
   },
   "active_assignments": [
     {
       "task_id": "T-20261216-01E",
       "title": "진에어 LJ367/LJ330 하나투어 5인 예약 진행",
       "owner": "파쿠리 (피클 일대장)",
-      "status": "awaiting_passenger_and_card_info",
-      "note": "결제 카드 선택 및 탑승객 5인 여권 영문명·생년월일 수신 후 하나투어 예약 진행 예정."
+      "status": "completed",
+      "note": "사용자 직접 결제 완료 및 하나투어 발권완료 확인(1,504,900원)."
     },
     {
       "task_id": "T-20261216-01B",
